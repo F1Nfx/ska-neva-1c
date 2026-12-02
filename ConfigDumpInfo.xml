@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.22">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.БюджетКлуба" id="3ed80026-6e12-4e2e-a128-00a2df5b8039" configVersion="8adc86cc6e49279d599d82b11736107f0df41fbb">
+			<Metadata name="AccumulationRegister.БюджетКлуба.Dimension.Сезон" id="9910ee77-10f4-4391-8f97-d8d892a794cb"/>
+			<Metadata name="AccumulationRegister.БюджетКлуба.Resource.СуммаФакт" id="a43d817c-4096-4e9a-9d29-f4e47ecd0188"/>
+			<Metadata name="AccumulationRegister.БюджетКлуба.Dimension.ЦФО" id="c6b18443-7b5c-4f53-9603-ec7b87719017"/>
+			<Metadata name="AccumulationRegister.БюджетКлуба.Resource.СуммаПлан" id="d5a7a053-b065-4a03-8ce2-63ef9f544c02"/>
+			<Metadata name="AccumulationRegister.БюджетКлуба.Dimension.СтатьяБюджета" id="df6b6ee3-5346-499f-be0f-6adbe2b43018"/>
+		</Metadata>
+		<Metadata name="Catalog.Игроки" id="1f58b2d3-aad3-4aa4-a340-26f7fe6db30c" configVersion="f3d9d063a41d1258fc1a057ac01c347be0a69256">
+			<Metadata name="Catalog.Игроки.Attribute.Амплуа" id="106570f1-c47c-4760-be41-495c33053638"/>
+			<Metadata name="Catalog.Игроки.Attribute.ИгровойНомер" id="58164ee4-1e51-4ba2-87e0-6dd8d599fb22"/>
+			<Metadata name="Catalog.Игроки.Attribute.ДатаРождения" id="6413a3b5-28a6-4b5a-a434-bf95bd3c2339"/>
+			<Metadata name="Catalog.Игроки.Attribute.Статус" id="eed3a5da-801c-46e7-b9e2-0ffa2a0957e9"/>
+		</Metadata>
+		<Metadata name="Catalog.Контрагенты" id="0d2bf6a5-0079-4fad-9303-4296b27de718" configVersion="41c2c11861c76ee9a2cb709647cadb0ba977ba50">
+			<Metadata name="Catalog.Контрагенты.Attribute.ТипКонтрагента" id="5563eb65-edf6-4c18-8dcd-d13537e366ed"/>
+			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="f75a7f49-45fc-4a61-b451-c84c382b925e"/>
+		</Metadata>
+		<Metadata name="Catalog.СтатьиБюджета" id="ae3f79d5-3c27-4340-a4fe-f1a8ace44bb9" configVersion="30e0ca48f06c0c15149f7edfa6bbfcf0ebaa83a3">
+			<Metadata name="Catalog.СтатьиБюджета.Attribute.ВидСтатьи" id="ae02c40f-c60d-4648-ad76-7e2d7bab4b85"/>
+		</Metadata>
+		<Metadata name="Catalog.ЦФО" id="2c0146bf-8a87-4214-8975-1561c865f0d1" configVersion="e25f6ed0690f84950a165df1d8ea46e14cdfde6b"/>
+		<Metadata name="Configuration.Конфигурация" id="d59e3852-f914-43c2-b335-51a62e56fadb" configVersion="bd4fcb0e8713a9f29834fdb264b70d6ba120de17"/>
+		<Metadata name="Document.Бюджет" id="571df3a3-644a-4151-aed4-ce0c532d0780" configVersion="ae1442caada71d38bf20cf450707bd26af480b27">
+			<Metadata name="Document.Бюджет.TabularSection.СоставБюджета" id="0333a1b2-4081-40ca-9b90-2c0661ecf88d"/>
+			<Metadata name="Document.Бюджет.TabularSection.СоставБюджета.Attribute.ЦФО" id="33cabcc8-2067-4a5c-8b10-70178750c468"/>
+			<Metadata name="Document.Бюджет.TabularSection.СоставБюджета.Attribute.Сумма" id="6facf955-ca7c-457c-af19-e66fae379724"/>
+			<Metadata name="Document.Бюджет.Attribute.Сезон" id="ccd10df9-96cc-4057-b0a0-264d08dad303"/>
+			<Metadata name="Document.Бюджет.TabularSection.СоставБюджета.Attribute.СтатьяБюджета" id="ef739c74-a096-4f78-9420-11f0211c8e95"/>
+		</Metadata>
+		<Metadata name="Document.Бюджет.ObjectModule" id="571df3a3-644a-4151-aed4-ce0c532d0780.0" configVersion="654643b9e42f3df31a1974b43c53fbeb56fc40d6"/>
+		<Metadata name="Document.Договор" id="e21b196b-933f-457c-a32a-9ec9bf0b530c" configVersion="efdd529446e4a67161d67ef9969e70975f252d2a">
+			<Metadata name="Document.Договор.Attribute.Контрагент" id="0c056971-acd3-4239-a71b-03d09be19441"/>
+			<Metadata name="Document.Договор.Attribute.Сумма" id="13ef95d1-3879-4df3-87f6-14bed4dbd372"/>
+			<Metadata name="Document.Договор.Attribute.ВидДоговора" id="adfebdfb-381c-4e5a-bcbe-34a394d8897a"/>
+			<Metadata name="Document.Договор.Attribute.ДатаНачала" id="b9075bec-a2c4-4bb3-8401-9f45554be0e0"/>
+			<Metadata name="Document.Договор.Attribute.Игрок" id="d6fa462f-a361-47e2-a9a0-906fa7ac8aa6"/>
+			<Metadata name="Document.Договор.Attribute.ДатаОкончания" id="f8a38bcf-1012-4552-a818-a42b9abb72ec"/>
+		</Metadata>
+		<Metadata name="Document.Договор.Form.ФормаДокумента" id="62038c2f-1067-4f12-b507-dd5a4e9d1078" configVersion="d5a233a2c464d3d4d677d086cfc16306d55ac487"/>
+		<Metadata name="Document.Договор.Form.ФормаДокумента.Form" id="62038c2f-1067-4f12-b507-dd5a4e9d1078.0" configVersion="1e9f0f23de8717b2b8f9106d9077cf83ce2abd39"/>
+		<Metadata name="Document.Договор.Template.ДоговорПечатнаяФорма" id="19eaaf8e-9b06-4c54-9a89-bea8c4b359c0" configVersion="94c6c5ece6d70203467587f0560acd19198d1c3c"/>
+		<Metadata name="Document.Договор.Template.ДоговорПечатнаяФорма.Template" id="19eaaf8e-9b06-4c54-9a89-bea8c4b359c0.0" configVersion="41fe5e314b6ad559f44ad6938e357b20da508d20"/>
+		<Metadata name="Document.Платеж" id="cd4e9714-241e-4cb0-8a39-7b2769742fad" configVersion="eec2c13695dbc6bf5e05ee0463d6e515e5170a96">
+			<Metadata name="Document.Платеж.Attribute.Контрагент" id="0c347e6d-c5cc-4677-a7ee-00f11b17791a"/>
+			<Metadata name="Document.Платеж.Attribute.ВидОперации" id="53b84be6-97da-46bb-8e71-a33645b0e723"/>
+			<Metadata name="Document.Платеж.Attribute.Сезон" id="6e385207-3849-4749-a1f5-3bf478ce63cd"/>
+			<Metadata name="Document.Платеж.Attribute.Сумма" id="72d4c484-f8ae-4328-bef5-231da4d6f922"/>
+			<Metadata name="Document.Платеж.Attribute.Договор" id="8464dc28-a270-4562-a808-fb255949cd7c"/>
+			<Metadata name="Document.Платеж.Attribute.Игрок" id="af06973a-05f9-46e6-84e9-a338c41c60bd"/>
+			<Metadata name="Document.Платеж.Attribute.ЦФО" id="af34e81e-f300-44f0-adf6-99e8d633d586"/>
+			<Metadata name="Document.Платеж.Attribute.СтатьяБюджета" id="d8b76708-623d-4e43-8a80-7c58312555f6"/>
+		</Metadata>
+		<Metadata name="Document.Платеж.ObjectModule" id="cd4e9714-241e-4cb0-8a39-7b2769742fad.0" configVersion="3b901f9fd8288d9e46efdebab4c6c1dca77c62bb"/>
+		<Metadata name="Enum.АмплуаИгрока" id="52b15d6f-e8d5-45d4-ac62-3236eab48fcb" configVersion="e71d151a6a59c8373a1118315b4fd19b173ccf59">
+			<Metadata name="Enum.АмплуаИгрока.EnumValue.Защитник" id="50af8f7f-a8cc-4e6c-b009-d403a446223c"/>
+			<Metadata name="Enum.АмплуаИгрока.EnumValue.Вратарь" id="97367deb-4a96-48f4-9fd6-c89b2b4d9ba8"/>
+			<Metadata name="Enum.АмплуаИгрока.EnumValue.Нападающий" id="f5557480-575d-43ae-8551-c341f718ced2"/>
+			<Metadata name="Enum.АмплуаИгрока.EnumValue.Полузащитник" id="f77a6f88-207b-4e88-bf90-24427d420187"/>
+		</Metadata>
+		<Metadata name="Enum.ВидДоговора" id="366cc75c-5f69-46e6-a420-5808fe8c2032" configVersion="13a56404cae110abdf3cc6ec726136815b2e6f52">
+			<Metadata name="Enum.ВидДоговора.EnumValue.Спонсорский" id="11bd7e98-ed07-45d8-8d0e-0293887d7720"/>
+			<Metadata name="Enum.ВидДоговора.EnumValue.Трудовой" id="469f4517-412c-4469-8dde-8e0d913ed784"/>
+			<Metadata name="Enum.ВидДоговора.EnumValue.Арендный" id="6b52f1c0-8faa-4e79-92ed-4b760feab96d"/>
+			<Metadata name="Enum.ВидДоговора.EnumValue.Трансферный" id="746357e2-1eaa-4bb9-8410-07775c0b3c16"/>
+		</Metadata>
+		<Metadata name="Enum.ВидОперации" id="77cbbb48-12df-4e13-820a-a4d74b68981d" configVersion="c04c1abea219de7c1cd7e74852521b2f84779022">
+			<Metadata name="Enum.ВидОперации.EnumValue.Расход" id="678685c0-cc01-43e1-9e9b-ddd1edec940c"/>
+			<Metadata name="Enum.ВидОперации.EnumValue.Приход" id="b6bc9b20-cde0-4d84-bbd7-87c2c92dd7e9"/>
+		</Metadata>
+		<Metadata name="Enum.ВидСтатьиБюджета" id="db4f567f-3de7-47bd-b6a6-9b4f52b87173" configVersion="de86c86f972cb589abbef5f731082d6ca4c25471">
+			<Metadata name="Enum.ВидСтатьиБюджета.EnumValue.Доход" id="3736731d-ff2d-4086-b3d5-7874b82b79f7"/>
+			<Metadata name="Enum.ВидСтатьиБюджета.EnumValue.Расход" id="fe3c662e-fce2-41de-91b1-536291e6ef00"/>
+		</Metadata>
+		<Metadata name="Enum.СтатусИгрока" id="3376961b-5fa0-4231-8d61-2e1752df0839" configVersion="68e0ec2d75608398e3f10e11ae109a4b4cbdaa7d">
+			<Metadata name="Enum.СтатусИгрока.EnumValue.Свободен" id="157b425b-934b-4b49-b1c0-e4138e845b6d"/>
+			<Metadata name="Enum.СтатусИгрока.EnumValue.Аренда" id="78c837f1-99fc-41d2-90bd-777a7a8b21ce"/>
+			<Metadata name="Enum.СтатусИгрока.EnumValue.ВКлубе" id="da7fec78-96c4-45eb-8e10-403095aecdae"/>
+		</Metadata>
+		<Metadata name="Enum.ТипКонтрагента" id="d541827b-3bac-480a-8148-6589a981d2d8" configVersion="f4b1f747b1ca47967b2c29090965fc38d878ce61">
+			<Metadata name="Enum.ТипКонтрагента.EnumValue.Поставщик" id="c6e4959e-9e82-4471-bb99-b01df51196ea"/>
+			<Metadata name="Enum.ТипКонтрагента.EnumValue.Спонсор" id="dbfdf583-9bde-42ea-aec3-e5e08aa01446"/>
+			<Metadata name="Enum.ТипКонтрагента.EnumValue.Агент" id="f4c5916f-1ed0-4c0e-af8e-9a5e3af1f314"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="1d4b8e3f-33c3-4e43-98a5-d22abf73597f" configVersion="8f4f3c2f29f6a77a6262f9d09796cdde19a9d03b"/>
+		<Metadata name="Report.ДвижениеДенежныхСредств" id="43e1f24b-aa7e-4698-9e37-023c6e5d18e0" configVersion="892539c98d832eb18e4856c78907fa4b1df87cc2"/>
+		<Metadata name="Report.ДвижениеДенежныхСредств.Template.ОсновнаяСхемаКомпоновкиДанных" id="03160cc2-a9bd-4758-9704-7f52a26f908e" configVersion="2192c84c6924bd146184e1ced6f5228a25371311"/>
+		<Metadata name="Report.ДвижениеДенежныхСредств.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="03160cc2-a9bd-4758-9704-7f52a26f908e.0" configVersion="59000d4755b8c07ca1f7dd37bd0c0745475aff2c"/>
+		<Metadata name="Report.ПланФактБюджета" id="976578d8-9a3a-47a7-b55e-a207874b9704" configVersion="e94f34d4fcbd3c6f924ded8918c08d492e4ee118"/>
+		<Metadata name="Report.ПланФактБюджета.Template.БюджетКлубаСКАНева" id="0b87227d-8223-474a-a36d-25e9440992b1" configVersion="e7e47bff825f6d194b7a1a218c6836c641464fff"/>
+		<Metadata name="Report.ПланФактБюджета.Template.БюджетКлубаСКАНева.Template" id="0b87227d-8223-474a-a36d-25e9440992b1.0" configVersion="379bcde03f374fa3013a3f817256e9c4f3f252bf"/>
+		<Metadata name="Role.Администратор" id="8d2a72b3-4de4-48d8-9084-264a9f18499d" configVersion="87d6f1987bdec84400365e0a35546d828d4266d7"/>
+		<Metadata name="Role.Администратор.Rights" id="8d2a72b3-4de4-48d8-9084-264a9f18499d.0" configVersion="4dee6c3ad273c2271ec480af98f87a2a476a7c5a"/>
+		<Metadata name="Role.Менеджер" id="889edcec-4558-4cf2-a1b1-7eba1e20a634" configVersion="f4490ba0fc1f81dc2f695c1e973ef5cfaa75e344"/>
+		<Metadata name="Role.Менеджер.Rights" id="889edcec-4558-4cf2-a1b1-7eba1e20a634.0" configVersion="6df3386126ab2a0e687ec76687eaf6f4b7fe29ef"/>
+		<Metadata name="Role.Финансист" id="c8343ddb-6f5c-4ee7-a58a-762656267eda" configVersion="48161c6031763d1acd03d00160390aae740e387e"/>
+		<Metadata name="Role.Финансист.Rights" id="c8343ddb-6f5c-4ee7-a58a-762656267eda.0" configVersion="679dbc09fb1b0e6e9819b440f6cd4ce3a476f737"/>
+		<Metadata name="Subsystem.Клуб" id="a111eea2-a89e-4d49-a11a-f63960777b74" configVersion="db73ff8e522396b57d1a09a66ad14b0176651f74"/>
+		<Metadata name="Subsystem.Финансы" id="03bf4659-706a-4748-a9f8-4f2a9b536f97" configVersion="81581607caa78f97daa88e8337c94ab87a7ab9f9"/>
+		<Metadata name="Subsystem.Финансы.Subsystem.Бюджет" id="8dbda92c-5efc-4b5e-ae3d-915a57e75ccf" configVersion="fe73ad877cf2361f8edb1671836fd946403fcaa6"/>
+		<Metadata name="Subsystem.Финансы.Subsystem.Платежи" id="5dc32c1d-345c-45cb-a8c4-3533ef866837" configVersion="68f7d41ad0e7dfebc1c7ce8f88ed52c1ba32d966"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
